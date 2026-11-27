@@ -11,6 +11,7 @@ import sunomiCover from "../assets/sunomi.png";
 import atmosCover from "../assets/atmos.png";
 import abacusCover from "../assets/abacus.jpg";
 import ragboxCover from "../assets/ragbox.jpg";
+import pagedCover from "../assets/paged.png";
 import volareCover from "../assets/volare.png";
 import chatgptpowertoysCover from "../assets/chatgptpowertoys.png";
 import smoltoolsCover from "../assets/smoltools.png";
@@ -104,6 +105,13 @@ const posts = await getPosts();
 
       <section class="flex flex-col gap-2" id="projects">
           <h1>Projects</h1>
+          <ProjectItem
+            name="Paged Editor"
+            desc="An interactive word processor where every element is a React component"
+            href="https://paged.davide.im/"
+            year="2026"
+            cover={pagedCover}
+          />
           <ProjectItem
             name="ragbox"
             desc="It's RAG in a box, as easy as it gets!"
